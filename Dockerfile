@@ -5,7 +5,7 @@ LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.description="Visual Studio Code image for Analytical Platform" \
       org.opencontainers.image.url="https://github.com/ministryofjustice/analytical-platform-visual-studio-code"
 
-ENV VISUAL_STUDIO_CODE_VERSION="1.148.0-1795526052"
+ENV VISUAL_STUDIO_CODE_VERSION="1.149.0-1796167719"
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c"]
 
