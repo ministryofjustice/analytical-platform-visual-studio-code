@@ -1,11 +1,11 @@
-FROM ghcr.io/ministryofjustice/analytical-platform-cloud-development-environment-base:1.81.0@sha256:7faf19f07a1f47d234104476f9e0bbaf9dbe9f987b4ce540e425a7788f641643
+FROM ghcr.io/ministryofjustice/analytical-platform-cloud-development-environment-base:1.82.0@sha256:23383011da5d6a580771f630a5a78dd4b1e9b02f45a5eccb012222d74cc051ed
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
       org.opencontainers.image.title="Visual Studio Code" \
       org.opencontainers.image.description="Visual Studio Code image for Analytical Platform" \
       org.opencontainers.image.url="https://github.com/ministryofjustice/analytical-platform-visual-studio-code"
 
-ENV VISUAL_STUDIO_CODE_VERSION="1.148.0-1795526052"
+ENV VISUAL_STUDIO_CODE_VERSION="1.149.0-1796167719"
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c"]
 

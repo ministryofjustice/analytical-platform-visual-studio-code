@@ -86,3 +86,18 @@ ignore:
       version: "4.4.3"
       location: "/usr/share/code/resources/app/node_modules/zod/package.json"
     reason: "Bundled directly in VS Code's app node_modules (code 1.142.0-1792035033); fixed upstream in zod 4.6.6. Requires a newer VS Code release. exp:2026-11-30"
+  # tar bundled inside npm's own node_modules; fixed upstream in tar 8.0.0.
+  - vulnerability: GHSA-5qxq-cgm8-6j7r
+    package:
+      type: npm
+      name: tar
+      version: "7.5.22"
+      location: "/usr/lib/node_modules/npm/node_modules/tar/package.json"
+    reason: "Bundled inside npm's own node_modules; fixed upstream in tar 8.0.0. Requires a newer npm release."
+  - vulnerability: GHSA-343g-5v7x-x325
+    package:
+      type: npm
+      name: tar
+      version: "7.5.22"
+      location: "/usr/lib/node_modules/npm/node_modules/tar/package.json"
+    reason: "Bundled inside npm's own node_modules; fixed upstream in tar 8.0.0. Requires a newer npm release."
