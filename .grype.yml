@@ -22,14 +22,6 @@ ignore:
     reason: "Third-party precompiled binary; Go module vulnerabilities require upstream rebuild/release. exp:2026-08-01"
   - vulnerability: CVE-2025-68121
     reason: "Detected in cloud-platform and git-lfs binaries; requires upstream rebuild with fixed Go toolchain. exp:2026-07-31"
-  # .NET 10 SDK dependency findings inherited from the shared base image.
-  # Fixed in package version 10.0.13; awaiting an upstream base image update.
-  - vulnerability: GHSA-846f-f764-76mx
-    package:
-      type: dotnet
-      name: System.Security.Cryptography.Pkcs
-      version: "10.0.12"
-    reason: ".NET 10 SDK dependency in the inherited base image; fixed upstream in 10.0.13. exp:2026-10-31"
   # Additional findings from image eda280f (2026-07-02).
   # Temporary ignores while awaiting upstream rebuilds or package feed updates.
   - vulnerability: CVE-2025-58187
@@ -44,8 +36,6 @@ ignore:
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-25679
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
-  - vulnerability: CVE-2026-27137
-    reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-27145
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-32280
@@ -54,16 +44,12 @@ ignore:
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-32283
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
-  - vulnerability: CVE-2026-33810
-    reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-33814
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-39836
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
   - vulnerability: CVE-2026-42504
     reason: "Detected in transitive/bundled components; no direct patch path in this repository at scan time. exp:2026-08-01"
-  - vulnerability: CVE-2026-7210
-    reason: "Python runtime is bundled by Miniconda/AWS CLI tracks; direct in-repo patch not currently available. exp:2026-08-01"
   - vulnerability: GHSA-mf9v-mfxr-j63j
     reason: "Detected in bundled/transitive dependencies not directly version-pinned in this repository. exp:2026-08-01"
   - vulnerability: GHSA-pc3f-x583-g7j2
@@ -100,10 +86,3 @@ ignore:
       version: "4.4.3"
       location: "/usr/share/code/resources/app/node_modules/zod/package.json"
     reason: "Bundled directly in VS Code's app node_modules (code 1.142.0-1792035033); fixed upstream in zod 4.6.6. Requires a newer VS Code release. exp:2026-11-30"
-  - vulnerability: GHSA-846f-f764-76mx
-    package:
-      type: dotnet
-      name: System.Security.Cryptography.Pkcs
-      version: "9.0.5"
-      location: "/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/vsce-sign/bin/vsce-sign"
-    reason: "Compiled into VS Code's self-contained vsce-sign binary (code 1.145.0-1793749366), used for extension signature verification; fixed upstream in System.Security.Cryptography.Pkcs 9.0.21. Cannot be patched in place; requires a newer VS Code release shipping a rebuilt vsce-sign. exp:2026-12-04"
