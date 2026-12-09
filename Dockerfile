@@ -1,4 +1,4 @@
-FROM ghcr.io/ministryofjustice/analytical-platform-cloud-development-environment-base:1.82.0@sha256:23383011da5d6a580771f630a5a78dd4b1e9b02f45a5eccb012222d74cc051ed
+FROM ghcr.io/ministryofjustice/analytical-platform-cloud-development-environment-base:1.83.0@sha256:d445fcd8ce40a11c88b0003cee9f4e57d1d9636bcb9931ddcfe06e588a2be58e
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
       org.opencontainers.image.title="Visual Studio Code" \
