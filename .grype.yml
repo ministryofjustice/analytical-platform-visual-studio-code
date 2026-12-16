@@ -56,6 +56,15 @@ ignore:
     reason: "Detected in bundled/transitive dependencies not directly version-pinned in this repository. exp:2026-08-01"
   - vulnerability: GHSA-qccp-gfcp-xxvc
     reason: "Detected in bundled/transitive dependencies not directly version-pinned in this repository. exp:2026-08-01"
+  # Go stdlib and golang.org/x/net findings in precompiled helm, gh and aws-sso binaries.
+  - vulnerability: GO-2026-7037
+    reason: "Detected in precompiled helm and aws-sso binaries; requires upstream rebuild with fixed Go toolchain (1.26.12). exp:2027-01-31"
+  - vulnerability: GO-2026-7038
+    reason: "Detected in precompiled helm binary; requires upstream rebuild with fixed Go toolchain (1.27.5). exp:2027-01-31"
+  - vulnerability: GO-2026-7051
+    reason: "Detected in precompiled helm, gh and aws-sso binaries (stdlib, golang.org/x/net); requires upstream rebuild. exp:2027-01-31"
+  - vulnerability: GO-2026-7052
+    reason: "Detected in precompiled helm and aws-sso binaries; requires upstream rebuild with fixed Go toolchain (1.26.12). exp:2027-01-31"
   # urllib3 vulnerability in the inherited Python environment.
   # Fixed upstream in urllib3 2.8.0; requires a newer cloud base image release.
   - vulnerability: GHSA-vxq7-64xx-v4gw
