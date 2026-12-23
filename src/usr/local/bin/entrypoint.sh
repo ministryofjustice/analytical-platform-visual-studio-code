@@ -4,6 +4,9 @@ bash /opt/analytical-platform/init/10-restore-bash.sh
 bash /opt/analytical-platform/init/20-create-workspace.sh
 bash /opt/analytical-platform/init/30-configure-aws-sso.sh
 
+# Remove stale Copilot agent host endpoint registry left on the persistent home by a previous pod
+rm -rf "${HOME}/.config/Code/agent-host"
+
 # Start Visual Studio Code Server
 /usr/bin/code serve-web \
   --without-connection-token \
